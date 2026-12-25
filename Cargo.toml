@@ -1,0 +1,33 @@
+[workspace]
+resolver = "3"
+members = [
+    "apps/menu-demo",
+    "crates/sleek-core",
+    "crates/sleek-demo",
+    "crates/sleek-sim",
+    "crates/sleek-widgets",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+
+[workspace.dependencies]
+sleek-core = { path = "crates/sleek-core" }
+sleek-demo = { path = "crates/sleek-demo" }
+sleek-sim = { path = "crates/sleek-sim" }
+sleek-widgets = { path = "crates/sleek-widgets" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

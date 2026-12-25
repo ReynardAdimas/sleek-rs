@@ -1,0 +1,16 @@
+[package]
+name = "sleek-menu-demo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Desktop simulator runner for the sleek-rs MVP settings demo"
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+sleek-core.workspace = true
+sleek-demo.workspace = true
+sleek-sim.workspace = true

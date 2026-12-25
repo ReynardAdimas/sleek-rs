@@ -1,0 +1,14 @@
+[package]
+name = "sleek-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Hardware-independent core types, rendering, and platform traits for sleek-rs"
+categories = ["embedded", "gui", "no-std"]
+keywords = ["embedded", "gui", "microcontroller", "no-std", "ui"]
+
+[lints]
+workspace = true
+
+[dependencies]

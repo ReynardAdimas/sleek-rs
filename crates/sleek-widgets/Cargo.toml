@@ -1,0 +1,15 @@
+[package]
+name = "sleek-widgets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Standard widgets for sleek-rs"
+categories = ["embedded", "gui", "no-std"]
+keywords = ["embedded", "gui", "microcontroller", "no-std", "ui"]
+
+[lints]
+workspace = true
+
+[dependencies]
+sleek-core.workspace = true

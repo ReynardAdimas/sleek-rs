@@ -1,0 +1,16 @@
+[package]
+name = "sleek-demo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "no_std application logic for the sleek-rs MVP settings demo"
+categories = ["embedded", "gui", "no-std"]
+keywords = ["embedded", "gui", "microcontroller", "no-std", "ui"]
+
+[lints]
+workspace = true
+
+[dependencies]
+sleek-core.workspace = true
+sleek-widgets.workspace = true
