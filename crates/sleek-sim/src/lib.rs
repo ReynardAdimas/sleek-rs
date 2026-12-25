@@ -1,16 +1,22 @@
 //! Host-side simulator support for `sleek-rs`.
 //!
-//! This crate is the only part of the MVP that uses `std`. It will provide a
-//! virtual RGB565 panel with controller-style GRAM, a desktop window backend,
-//! keyboard-to-event mapping, and headless snapshots for tests.
-//!
-//! The simulator is never linked into firmware.
-//!
-//! # Status
-//!
-//! M0 scaffold only. The simulator backend arrives in M1.
+//! [`VirtualPanel`] provides a full RGB565 framebuffer representing display
+//! controller GRAM. UI code still renders through the same small band buffer as
+//! a hardware target. The optional `window` feature adds a desktop presenter.
 
 #![forbid(unsafe_code)]
 
-// Keep the intended dependency boundary in place during the M0 skeleton.
-use sleek_core as _;
+mod panel;
+mod recording;
+
+#[cfg(feature = "window")]
+mod window;
+
+pub use panel::{PanelError, VirtualPanel};
+pub use recording::{Flush, RecordingPanel};
+
+#[cfg(feature = "window")]
+pub use minifb::Scale;
+
+#[cfg(feature = "window")]
+pub use window::SimulatorWindow;

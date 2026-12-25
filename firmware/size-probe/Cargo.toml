@@ -1,0 +1,21 @@
+[package]
+name = "sleek-size-probe"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+publish = false
+build = "build.rs"
+
+[dependencies]
+cortex-m = "0.7.10"
+cortex-m-rt = "0.7.7"
+panic-halt = "1.0.0"
+sleek-core = { path = "../../crates/sleek-core" }
+sleek-demo = { path = "../../crates/sleek-demo" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"

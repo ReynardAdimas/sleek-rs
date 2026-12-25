@@ -12,3 +12,4 @@ keywords = ["embedded", "gui", "microcontroller", "no-std", "ui"]
 workspace = true
 
 [dependencies]
+font8x8 = { version = "0.3.1", default-features = false }

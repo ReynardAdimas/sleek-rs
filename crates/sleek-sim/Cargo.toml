@@ -11,5 +11,12 @@ keywords = ["embedded", "gui", "simulator", "ui"]
 [lints]
 workspace = true
 
+[features]
+default = []
+window = ["dep:minifb"]
+
 [dependencies]
 sleek-core.workspace = true
+minifb = { version = "0.29.1", optional = true }
+[dev-dependencies]
+sleek-demo.workspace = true

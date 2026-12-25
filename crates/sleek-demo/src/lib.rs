@@ -1,17 +1,14 @@
-//! Application logic for the MVP Display settings demo.
+//! Application logic and examples for `sleek-rs`.
 //!
-//! This `no_std`, allocation-free crate owns the demo state, input handling,
-//! and view composition. Both the desktop simulator runner and the bare-metal
-//! size probe reuse this crate so the MVP is exercised on the target profile.
-//!
-//! # Status
-//!
-//! M0 scaffold only. The demo contract is defined in `docs/mvp.md`; the
-//! application is implemented in M4.
+//! `test_pattern` covers basic rendering, `text_layout` demonstrates text and
+//! layout, `button_demo` covers input handling, and `settings` is the complete
+//! Display settings application.
 
 #![no_std]
 #![forbid(unsafe_code)]
 
-// Keep the intended dependency boundary in place during the M0 skeleton.
-use sleek_core as _;
-use sleek_widgets as _;
+pub mod button_demo;
+pub mod profile;
+pub mod settings;
+pub mod test_pattern;
+pub mod text_layout;

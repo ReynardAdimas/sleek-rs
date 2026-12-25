@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "no_std application logic for the sleek-rs MVP settings demo"
+description = "no_std application logic for the sleek-rs Display settings demo"
 categories = ["embedded", "gui", "no-std"]
 keywords = ["embedded", "gui", "microcontroller", "no-std", "ui"]
 

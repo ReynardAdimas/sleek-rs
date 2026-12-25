@@ -1,7 +1,8 @@
 [workspace]
 resolver = "3"
+exclude = ["firmware/size-probe"]
 members = [
-    "apps/menu-demo",
+    "examples/menu-demo",
     "crates/sleek-core",
     "crates/sleek-demo",
     "crates/sleek-sim",
